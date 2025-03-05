@@ -1,51 +1,44 @@
 
 
 ### ¿En que se basa la aplicación?
-El proyecto es una aplicación móvil desarrollada en Android Studio que permite a los usuarios capturar y compartir fotos en tiempo real utilizando ambas cámaras, programar recordatorios para subir contenido, y visualizar la ubicación en tiempo real de amigos en un mapa. Además, ofrece funciones de interacción, como reacciones con fotos a las publicaciones de otros usuarios. La aplicación integra medidas de seguridad, como acceso mediante huella digital o Face ID, y garantiza la privacidad del usuario al seguir políticas específicas. El desarrollo técnico se lleva a cabo en Android Studio, aprovechando bibliotecas y frameworks relevantes. El proyecto se encuentra disponible en GitHub para facilitar la colaboración y la revisión del código fuente.   
+El proyecto es una aplicación móvil desarrollada en Android Studio que permite a los usuarios compartir su ubicación en tiempo real, establecer zonas seguras, recibir alertas personalizadas y visualizar un historial de ubicaciones de sus contactos. También integra funciones de interacción social como la publicación de fotos y la recepción de notificaciones.
 
 ### ¿Cuál es su propósito?
-El propósito fundamental de nuestra aplicación reside en proporcionar una experiencia de entretenimiento única y cautivadora para los usuarios que la utilicen, esta es como un espacio interactivo donde los usuarios pueden no solo compartir momentos en tiempo real mediante la captura de fotos con ambas cámaras, sino también disfrutar de la emoción de la programación de recordatorios para subir contenido de manera regular.
+El propósito fundamental de nuestra aplicación es mejorar la seguridad y la conectividad entre familiares, amigos y grupos cercanos. Proporciona una forma eficiente de monitorear ubicaciones en tiempo real sin invadir la privacidad, facilitando la coordinación de encuentros y la respuesta rápida en situaciones de emergencia.
 
-### ¿Que caracteriza a nuestra aplicación frente a otras aplicaciones?
-El elemento social se intensifica con la inclusión de un servicio de ubicación en tiempo real, permitiendo a los usuarios visualizar la posición de sus amigos en un mapa, añadiendo un componente de conexión y exploración a la experiencia. La función de reaccionar con fotos a las publicaciones de otros usuarios amplifica la interacción y crea un entorno dinámico y participativo.
+###¿Qué caracteriza a nuestra aplicación frente a otras aplicaciones?
+Lo que nos diferencia frente a otras aplicaciones es:
 
-Esta aplicación no solo se presenta como una plataforma de entretenimiento, sino como un ecosistema completo que fusiona la innovación tecnológica con la expresión creativa, brindando a los usuarios una experiencia única y envolvente en el mundo de la captura de momentos y la conexión social.
+La combinación de ubicación en tiempo real con interacción social.
+Personalización avanzada de zonas seguras y alertas.
+Un modo de emergencia para compartir la ubicación instantáneamente con contactos de confianza.
+La posibilidad de integración con dispositivos wearables como relojes inteligentes.
+Un modo invisible temporal que permite ocultar la ubicación sin desactivar completamente el rastreo.
 
-### Características de la aplicación
+###Características de la aplicación
 Las características principales de la aplicación serán:
+• Compartir ubicación en tiempo real con contactos seleccionados.
+• Historial de ubicaciones recientes de amigos y familiares.
+• Modo de emergencia para alertar contactos de confianza.
+• Zonas seguras con notificaciones de entrada y salida.
+• Feed social con fotos y ubicaciones compartidas.
 
-•	Subida de fotos en tiempo real con ambas cámaras.
-
-•       Foto reacción de las fotos en tiempo real
-
-•	Programación de recordatorios para subir fotos ("Es hora de subir tu Realphoto").
-
-•	Servicio de ubicación en tiempo real para visualizar a tus amigos en un mapa.
-
-### Funcionalidades
 Y las funcionalidades específicas:
+• Creación de eventos grupales con geolocalización compartida.
+• Integración con smartwatches y pulseras inteligentes.
+• Notificaciones automáticas cuando un contacto está cerca.
+• Configuración personalizada de privacidad y visibilidad de ubicación.
 
-•	El acceso a la cámara para subir fotos.
+###Forma de interacción
+• Los usuarios podrán interactuar mediante comentarios y reacciones en el feed social.
+• Habrá alertas automáticas cuando un usuario entre o salga de una zona segura.
+• Notificaciones personalizadas cuando amigos cercanos estén en la misma área.
+• Opción de compartir ubicaciones en tiempo real solo con personas seleccionadas.
 
-•	La integración con GPS para la función de ubicación.
-
-•	El acceso a contactos para conectar con amigos.
-
-•	Las opciones de seguridad: huella digital, Face ID, etc.
-
-### Forma de interacción
-La forma de interacción y Comunicación de nuestra aplicación será:
-
-•	La posibilidad de reaccionar con fotos a las publicaciones de otros usuarios.
-
-•	Las restricciones en la interacción basadas en la propia participación del usuario.
-
-
-### Seguridad y confidencialidad
-La seguridad y Privacidad de nuestra aplicación se basa en:
-
-•	Se han implementarán rigurosas medidas de seguridad, incluyendo opciones de acceso a través de huella digital o Face ID, para asegurar la privacidad y la confidencialidad de los usuarios, la aplicación se rige como un escaparate técnico, desarrollada con la potente herramienta de Android Studio, respaldada por bibliotecas y frameworks de vanguardia.
-
-
-
-
+###Seguridad y confidencialidad
+La seguridad y privacidad de nuestra aplicación se basa en:
+• Encriptación de datos para proteger la información de los usuarios.
+• Opciones de visibilidad personalizables (solo amigos, familiares o nadie).
+• Modo invisible temporal para ocultar la ubicación de manera discreta.
+• Control parental para usuarios menores de edad.
+• No compartir la ubicación con terceros sin consentimiento del usuario.
