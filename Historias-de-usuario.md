@@ -1,79 +1,59 @@
-### Historia usuario 1.
-* Como usuario, quiero registrarme en la aplicación para poder acceder a sus funcionalidades.
+###Historia de Usuario 1
+Como usuario, quiero ver el historial de ubicación de mi grupo cercano
+Criterios de aceptación:  
+- Asegurarse de que el historial de ubicación sea accesible y fácil de visualizar.  
+- Permitir la consulta de ubicaciones recientes dentro de un rango de tiempo configurable.  
 
-Criterios de aceptación:
-Asegurarse de que el proceso de registro captura todos los datos necesarios.
-Validar los datos del usuario para evitar registros duplicados o incorrectos.
+###Historia de Usuario 2
+Como usuario, quiero poder ver la ubicación en tiempo real de mis seres queridos
+Criterios de aceptación:  
+- Proporcionar actualizaciones en tiempo real con una precisión adecuada.  
+- Asegurar opciones de privacidad y control de visibilidad de la ubicación.  
 
-### Historia usuario 2.
-* Como usuario, quiero iniciar sesión para acceder a mi cuenta y ver mi feed de actividad.
+###Historia de Usuario 3
+Como usuario, quiero recibir notificaciones cuando un amigo o familiar me envíe un mensaje
+Criterios de aceptación:  
+- Desarrollar un sistema de alertas para notificar nuevos mensajes recibidos.  
+- Asegurar que la notificación sea visible y permita una respuesta rápida.  
 
-Criterios de aceptación:
-Proporcionar una forma segura de autenticación.
-Ofrecer la opción de recuperar la contraseña en caso de olvido.
+###Historia de Usuario 4
+Como usuario, quiero ver un feed donde mis amigos y familiares compartan sus ubicaciones y fotos recientes
+Criterios de aceptación:  
+- Integrar una sección de noticias con publicaciones de ubicaciones y fotos.  
+- Permitir interacciones como comentarios y reacciones en las publicaciones.  
 
-### Historia usuario 3. 
-* Como usuario, quiero poder chatear con otros usuarios para interactuar con la comunidad.
+###Historia de Usuario 5
+Como usuario, quiero definir zonas seguras (hogar, escuela, trabajo) para recibir notificaciones cuando mis contactos entren o salgan de esas áreas
+Criterios de aceptación:  
+- Facilitar la configuración de zonas seguras con geovallas.  
+- Enviar alertas automáticas cuando un contacto entre o salga de una zona establecida.  
 
-Criterios de aceptación:
-Desarrollar una interfaz de chat que permita enviar y recibir mensajes en tiempo real.
-Mostrar el historial de mensajes para facilitar la continuidad de las conversaciones.
+###Historia de Usuario 6
+Como usuario, quiero activar un modo invisible por un tiempo determinado para ocultar mi ubicación sin desactivar completamente el rastreo
+Criterios de aceptación:  
+- Permitir activar el modo invisible con una duración personalizable.  
+- Mantener el rastreo en segundo plano sin mostrar la ubicación a otros usuarios.  
 
-### Historia usuario 4. 
-* Como usuario, quiero usar el mapa para localizar eventos o amigos cercanos.
+###Historia de Usuario 7
+Como usuario, quiero activar un modo de emergencia que envíe mi ubicación a mis contactos de confianza
+Criterios de aceptación:  
+- Desplegar una opción rápida para activar la alerta de emergencia.  
+- Enviar notificaciones con la ubicación exacta a contactos previamente seleccionados.  
 
-Criterios de aceptación:
-Integrar mapas que muestren puntos de interés relacionados con la comunidad de usuarios.
-Permitir a los usuarios seleccionar ubicaciones para organizar o unirse a eventos.
+###Historia de Usuario 8
+Como usuario, quiero recibir alertas cuando un amigo esté cerca de mi ubicación actual
+Criterios de aceptación:  
+- Implementar un sistema de detección de proximidad basado en GPS.  
+- Asegurar que la notificación se active solo dentro de un rango definido por el usuario.  
 
-### Historia usuario 5. 
-* Como usuario, quiero poder editar mi perfil para actualizar mi información personal.
+###Historia de Usuario 9
+Como usuario, quiero crear eventos grupales donde pueda ver en tiempo real la ubicación de todos los participantes en un solo mapa
+Criterios de aceptación:  
+- Facilitar la creación y administración de eventos con geolocalización compartida.  
+- Asegurar que los participantes puedan unirse y salir del evento sin problemas.  
 
-Criterios de aceptación:
-Facilitar el acceso a la configuración del perfil.
-Permitir la actualización de información personal como foto de perfil, nombre, etc.
-
-### Historia usuario 6. 
-Como usuario, quiero tomar fotos dentro de la aplicación para compartir instantáneamente en mi feed o enviarlas en chats.
-
-Criterios de aceptación:
-Permitir el acceso a la cámara del dispositivo para tomar fotos.
-Ofrecer opciones para editar la foto antes de enviarla o publicarla.
-
-### Historia usuario 7. 
-Como usuario, quiero ver las actividades recientes en mi feed para estar al día con lo que ocurre en la comunidad.
-
-Criterios de aceptación:
-Desplegar un feed de noticias con las últimas actividades de los usuarios que sigo.
-Permitir interactuar con estas publicaciones mediante "me gusta" y comentarios.
-
-### Historia usuario 8. 
-Como usuario, quiero enviar mensajes directos a otros usuarios para mantener conversaciones privadas.
-
-Criterios de aceptación:
-Implementar una funcionalidad de mensajes privados además del chat grupal.
-Notificar a los usuarios cuando reciban nuevos mensajes.
-
-### Historia usuario 9. 
-Como usuario, quiero buscar y añadir amigos en la aplicación para conectar con más personas de la comunidad.
-
-Criterios de aceptación:
-Facilitar una función de búsqueda para encontrar otros usuarios por nombre o intereses.
-Permitir enviar y aceptar solicitudes de amistad para expandir mi red.
-
-### Historia usuario 10.
-Como usuario quiero que la app permita el acceso mediante verificación de huella digital
-
-Criterios de aceptación: 
-Para que pueda ingresar de manera segura y rápida sin necesidad de recordar contraseñas.
-
-### Historia usuario 11.
-Como usuario quiero que la aplicación me solicite permisos para acceder a mi ubicación, cámara y contactos
-
-Criterios de aceptación:
-Para poder utilizar todas las funcionalidades de la app, incluyendo compartir mi ubicación, tomar fotos y seleccionar contactos desde mi agenda.
-
-### Historia de usuario 12.
-Como Usuario quiero recibir notificaciones cada vez que llegue un nuevo mensaje Para poder estar al tanto de la comunicación sin necesidad de revisar constantemente la app
-
-Criterios de aceptación: Para poder utilizar todas las funcionalidades de la app,
+###Historia de Usuario 10
+Como usuario, quiero que la app se conecte con mi smartwatch o pulsera inteligente para recibir alertas y notificaciones sin depender del celular
+Criterios de aceptación:  
+- Para garantizar la integración con dispositivos wearables compatibles.  
+- Enviar notificaciones en tiempo real a relojes inteligentes sin necesidad de abrir la app.
