@@ -8,7 +8,7 @@ Tengo 22 años de edad, hago doble carrera, estudio ingeniería de sistemas y ad
 ***
 
 ###  **Eduardo de brigard**
-![WhatsApp Image 2025-03-05 at 2 23 09 PM](https://github.com/user-attachments/assets/bf59127e-65e8-4b2d-9ab1-5a43fec6854f)
+<img src="https://github.com/user-attachments/assets/b4758ff0-f916-4fbe-9cdd-e5b7dffc4c35" alt="Imagen pequeña" width="150">
 
 
 
