@@ -1,1 +1,1 @@
-Welcome to the Echo wiki!
+Bienvenidos a nuestra wiki
