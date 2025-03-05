@@ -18,7 +18,7 @@ Tengo 22 años, estudio ingeniería de sistemas y me gusta leer artículos encic
 ***
 
 ###  **Juan Diego Romero Plata**
-![WhatsApp Image 2025-03-05 at 2 23 09 PM Chico](https://github.com/user-attachments/assets/bf59127e-65e8-4b2d-9ab1-5a43fec6854f)alt="Imagen pequeña" width="180">
+<img src="https://github.com/user-attachments/assets/bf59127e-65e8-4b2d-9ab1-5a43fec6854f" alt="Imagen pequeña" width="180">
 
 Tengo 22 años, estudio ingeniería de sistemas y mis gustos se basan en la tecnología y la música
 
