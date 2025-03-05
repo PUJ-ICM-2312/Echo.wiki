@@ -24,6 +24,6 @@ Tengo 22 años, estudio ingeniería de sistemas y mis gustos se basan en la tecn
 
 ***
 
-###  **Paula Malagon **
+###  **Paula Malagon**
 
 Tengo 22 años, soy estudiante de ingeniería de sistemas y me gusta el desarrollo de software.
