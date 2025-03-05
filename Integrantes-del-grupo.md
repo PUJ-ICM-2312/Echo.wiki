@@ -1,5 +1,3 @@
-# ## ### Integrantes del grupo 
-
 
 ***
 ###  **Diego Coronado Doria**
