@@ -1,22 +1,22 @@
-###Historia de Usuario 1
+### Historia de Usuario 1
 Como usuario, quiero ver el historial de ubicación de mi grupo cercano
 Criterios de aceptación:  
 - Asegurarse de que el historial de ubicación sea accesible y fácil de visualizar.  
 - Permitir la consulta de ubicaciones recientes dentro de un rango de tiempo configurable.  
 
-###Historia de Usuario 2
+### Historia de Usuario 2
 Como usuario, quiero poder ver la ubicación en tiempo real de mis seres queridos
 Criterios de aceptación:  
 - Proporcionar actualizaciones en tiempo real con una precisión adecuada.  
 - Asegurar opciones de privacidad y control de visibilidad de la ubicación.  
 
-###Historia de Usuario 3
+### Historia de Usuario 3
 Como usuario, quiero recibir notificaciones cuando un amigo o familiar me envíe un mensaje
 Criterios de aceptación:  
 - Desarrollar un sistema de alertas para notificar nuevos mensajes recibidos.  
 - Asegurar que la notificación sea visible y permita una respuesta rápida.  
 
-###Historia de Usuario 4
+### Historia de Usuario 4
 Como usuario, quiero ver un feed donde mis amigos y familiares compartan sus ubicaciones y fotos recientes
 Criterios de aceptación:  
 - Integrar una sección de noticias con publicaciones de ubicaciones y fotos.  
