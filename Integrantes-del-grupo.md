@@ -31,7 +31,7 @@ Tengo 22 años, estudio ingeniería de sistemas y mis gustos se basan en la tecn
 Tengo 22 años, soy estudiante de ingeniería de sistemas y me gusta el desarrollo de software.
 
 ###  **Sergio Cuellar**
-<img src="(https://github.com/user-attachments/assets/d17749e6-11df-4771-8007-ee148e616aa9)" alt="Imagen pequeña" width="240">
+<img src="https://github.com/user-attachments/assets/d17749e6-11df-4771-8007-ee148e616aa9" alt="Imagen pequeña" width="240">
 
 
 Tengo 22 años, soy estudiante de ingeniería de sistemas y me gusta el desarrollo de software.
