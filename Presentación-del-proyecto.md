@@ -7,11 +7,11 @@ Bienvenidos a la wiki del proyecto Echo, qué es Echo? Simple, una app/ red soci
 ## Funcionalidades principales
 
 * Mapa con ubicación en tiempo real
-*Chat
-*Zonas seguras
-*Manejo de grupos de amigos o familia
-*Feed de post
-*Manejo de zonas calientes para eventos
+* Chat
+* Zonas seguras
+* Manejo de grupos de amigos o familia
+* Feed de post
+* Manejo de zonas calientes para eventos
 
 ---
 
